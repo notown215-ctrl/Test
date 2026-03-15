@@ -1,0 +1,351 @@
+<linker>
+  <assembly fullname="Assembly-CSharp, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="AnalyticsEventLogger" preserve="all" />
+    <type fullname="API.ADS.BannerBlocker" preserve="all" />
+    <type fullname="App.UI.ActionWindowButton" preserve="all" />
+    <type fullname="App.UI.BasicToolsMenuView" preserve="all" />
+    <type fullname="App.UI.BevelMenuView" preserve="all" />
+    <type fullname="App.UI.ChangeSegmentsMenuView" preserve="all" />
+    <type fullname="App.UI.DrawCutLoopView" preserve="all" />
+    <type fullname="App.UI.DrawCutView" preserve="all" />
+    <type fullname="App.UI.DrawFaceView" preserve="all" />
+    <type fullname="App.UI.EdgesMenuView" preserve="all" />
+    <type fullname="App.UI.FaceMenuView" preserve="all" />
+    <type fullname="App.UI.FileTopMenuView" preserve="all" />
+    <type fullname="App.UI.InterfaceTopMenuView" preserve="all" />
+    <type fullname="App.UI.Legacy.IMGUI.Menu" preserve="all" />
+    <type fullname="App.UI.LightToolsSectionView" preserve="all" />
+    <type fullname="App.UI.MainMenuView" preserve="all" />
+    <type fullname="App.UI.MaterialToolsPanelView" preserve="all" />
+    <type fullname="App.UI.ModelingToolsPanelTutorialAllModeView" preserve="all" />
+    <type fullname="App.UI.ModelingToolsPanelTutorialEmptyView" preserve="all" />
+    <type fullname="App.UI.ModelingToolsPanelTutorialVertexModeView" preserve="all" />
+    <type fullname="App.UI.ModelingToolsView" preserve="all" />
+    <type fullname="App.UI.ModesTopMenuView" preserve="all" />
+    <type fullname="App.UI.ObjectMenuView" preserve="all" />
+    <type fullname="App.UI.OrientationBasedSizeChanger" preserve="all" />
+    <type fullname="App.UI.OrientationChangeListener" preserve="all" />
+    <type fullname="App.UI.SculptingToolsMoveView" preserve="all" />
+    <type fullname="App.UI.SculptingToolsSectionView" preserve="all" />
+    <type fullname="App.UI.SettingsTopMenuView" preserve="all" />
+    <type fullname="App.UI.ShareFbxButton" preserve="all" />
+    <type fullname="App.UI.TexturePaintSectionView" preserve="all" />
+    <type fullname="App.UI.TextureScaleScrollMenuView" preserve="all" />
+    <type fullname="App.UI.TextureToolsSubMenuSelectionView" preserve="all" />
+    <type fullname="App.UI.TopRightMenuView" preserve="all" />
+    <type fullname="App.UI.UIBaseWindow" preserve="all" />
+    <type fullname="App.UI.UVEditorToolsSectionView" preserve="all" />
+    <type fullname="App.UI.VertexPaintModeView" preserve="all" />
+    <type fullname="App.UI.VertexPaintToolsSectionView" preserve="all" />
+    <type fullname="App.UI.VerticesMenuView" preserve="all" />
+    <type fullname="App.UI.View.BaseButtonView" preserve="all" />
+    <type fullname="App.UI.View.BaseTogglView" preserve="all" />
+    <type fullname="App.UI.View.BaseValueButtonView" preserve="all" />
+    <type fullname="App.UI.View.ClickSelectedBaseButtonView" preserve="all" />
+    <type fullname="App.UI.View.CreatePrimitiveButton" preserve="all" />
+    <type fullname="App.UI.View.GridSnapStepViewButton" preserve="all" />
+    <type fullname="App.UI.View.LanguageButtonView" preserve="all" />
+    <type fullname="App.UI.View.UIButtonView" preserve="all" />
+    <type fullname="App.UI.View.UnitsMeasurementButtonView" preserve="all" />
+    <type fullname="App.UI.View.ValueTextAndResendDragButtonView" preserve="all" />
+    <type fullname="App.UI.Windows.Legacy.SoftHardUpdateServiceWindow" preserve="all" />
+    <type fullname="App.UI.Windows.Legacy.SubscribeWindow" preserve="all" />
+    <type fullname="App.UI.Windows.View.ShowNewLoacalizationWindowView" preserve="all" />
+    <type fullname="BaseToolsTabView" preserve="all" />
+    <type fullname="BrushSizeScrollMenuView" preserve="all" />
+    <type fullname="BrushSizeView" preserve="all" />
+    <type fullname="BrushStrenghtView" preserve="all" />
+    <type fullname="ChangeSegmentsDragChecker" preserve="all" />
+    <type fullname="ChangeSegmentSettings" preserve="all" />
+    <type fullname="Cheat.CheatPanelView" preserve="all" />
+    <type fullname="Cheat.CheatsButton" preserve="all" />
+    <type fullname="CheatActivator" preserve="all" />
+    <type fullname="CreateNewFileOnStartHelper" preserve="all" />
+    <type fullname="CUIColorPicker" preserve="all" />
+    <type fullname="CustomLocalizationComponent" preserve="all" />
+    <type fullname="DefaultNamespace.LowMemoryTrigger" preserve="all" />
+    <type fullname="DragResender" preserve="all" />
+    <type fullname="FeaturesTutorialsSettings" preserve="all" />
+    <type fullname="FileBrowserUIBaseWindow" preserve="all" />
+    <type fullname="Funcs" preserve="all" />
+    <type fullname="FuncsCamera" preserve="all" />
+    <type fullname="FuncsMove" preserve="all" />
+    <type fullname="GOStateManager" preserve="all" />
+    <type fullname="GridMenuView" preserve="all" />
+    <type fullname="ImportNotPayerWindow" preserve="all" />
+    <type fullname="InteractableTabView" preserve="all" />
+    <type fullname="LanguageItemView" preserve="all" />
+    <type fullname="LightColorPickerView" preserve="all" />
+    <type fullname="LightOptionsView" preserve="all" />
+    <type fullname="LightScrollMenuView" preserve="all" />
+    <type fullname="LoadingScreenWindow" preserve="all" />
+    <type fullname="Main" preserve="all" />
+    <type fullname="MatchingFontSize" preserve="all" />
+    <type fullname="MaterialsDataBase" preserve="all" />
+    <type fullname="MaterialSelector" preserve="all" />
+    <type fullname="MaterialView" preserve="all" />
+    <type fullname="MenuInteractableComponent" preserve="all" />
+    <type fullname="MessageHelper" preserve="all" />
+    <type fullname="MetaCore.UI.UICanvasRootShifter" preserve="all" />
+    <type fullname="ModelingApp.DebugTools.DebugSlider" preserve="all" />
+    <type fullname="ModelingApp.Discord.DiscordInvitationWindow" preserve="all" />
+    <type fullname="ModelingApp.Discord.DiscordSharingButtonView" preserve="all" />
+    <type fullname="ModelingApp.Discord.DiscordSharingWindow" preserve="all" />
+    <type fullname="ModelingApp.LightView" preserve="all" />
+    <type fullname="ModelingApp.ModelCatalogue" preserve="all" />
+    <type fullname="ModelingApp.TextureCatalogue" preserve="all" />
+    <type fullname="ModelingApp.TextureCatalogueFolderView" preserve="all" />
+    <type fullname="ModelingApp.TextureCatalogueItemView" preserve="all" />
+    <type fullname="ModelingApp.TextureCatalogueWindow" preserve="all" />
+    <type fullname="ModelingApp.Tutorial.ChooseAnotherOrOkWindow" preserve="all" />
+    <type fullname="ModelingApp.Tutorial.TutorialButton" preserve="all" />
+    <type fullname="ModelingApp.Tutorial.TutorialScene" preserve="all" />
+    <type fullname="ModelingApp.UI.ModelCatalogueFolderView" preserve="all" />
+    <type fullname="ModelingApp.UI.ModelCatalogueItemView" preserve="all" />
+    <type fullname="ModelingApp.UI.ModelCatalogueWindow" preserve="all" />
+    <type fullname="ModelingApp.UI.Windows.Presentation.ConfirmSaveOrExportPopupPresenter" preserve="all" />
+    <type fullname="ModelingApp.UI.Windows.Presentation.ConfirmServicePopupPresenter" preserve="all" />
+    <type fullname="ModelingApp.UI.Windows.Presentation.CustomConfirmPopupPresenter" preserve="all" />
+    <type fullname="ModelingApp.UI.Windows.Presentation.LanguageSettingsPopupPresenter" preserve="all" />
+    <type fullname="ModelingApp.UI.Windows.Presentation.Tutorial.TutorialInteractivePopupPresenter" preserve="all" />
+    <type fullname="ModelingApp.UI.Windows.Presentation.Tutorial.TutorialVideoPopupPresenter" preserve="all" />
+    <type fullname="ModelingApp.UI.Windows.Presentation.UnitsMeasurementSettingsPopupPresenter" preserve="all" />
+    <type fullname="ModelingApp.Undo.Manipulators.ManipulatorButtonCollectionView" preserve="all" />
+    <type fullname="ModelingApp.Undo.Manipulators.ManipulatorScaler" preserve="all" />
+    <type fullname="ModelingApp.Undo.Manipulators.MovementManipulator" preserve="all" />
+    <type fullname="ModelingApp.Undo.Manipulators.RotationManipulator" preserve="all" />
+    <type fullname="ModelingApp.Undo.Manipulators.ScaleManipulator" preserve="all" />
+    <type fullname="ModelingModeTabView" preserve="all" />
+    <type fullname="ModelingToolsPanelTutorialExtrudeView" preserve="all" />
+    <type fullname="ModelPreviewCreator" preserve="all" />
+    <type fullname="OfferView" preserve="all" />
+    <type fullname="OpacityScrollMenuView" preserve="all" />
+    <type fullname="OpenPermissionSettings" preserve="all" />
+    <type fullname="OpenShopButton" preserve="all" />
+    <type fullname="OverlayTextController" preserve="all" />
+    <type fullname="PixelPerfectBorder" preserve="all" />
+    <type fullname="PositionButtonView" preserve="all" />
+    <type fullname="PostRenderer" preserve="all" />
+    <type fullname="PrivacyWindow" preserve="all" />
+    <type fullname="RadialProgressView" preserve="all" />
+    <type fullname="RateUsServiceWindowView" preserve="all" />
+    <type fullname="RedDot" preserve="all" />
+    <type fullname="RestoreButton" preserve="all" />
+    <type fullname="ScreenCaptureWindowView" preserve="all" />
+    <type fullname="ScreenPreview" preserve="all" />
+    <type fullname="Sculpt" preserve="all" />
+    <type fullname="SculptingMoveTabView" preserve="all" />
+    <type fullname="SculptingTabView" preserve="all" />
+    <type fullname="SculptingToolsView" preserve="all" />
+    <type fullname="SelectorMaterialTabView" preserve="all" />
+    <type fullname="SharePopupPresenter" preserve="all" />
+    <type fullname="SmoothBorderScrollMenuView" preserve="all" />
+    <type fullname="SpriteAnimation" preserve="all" />
+    <type fullname="SubTabView" preserve="all" />
+    <type fullname="Syst" preserve="all" />
+    <type fullname="SystemMessagePopupPresenter" preserve="all" />
+    <type fullname="TabView" preserve="all" />
+    <type fullname="TextRTLAnchoredComponent" preserve="all" />
+    <type fullname="TextureColorPickerView" preserve="all" />
+    <type fullname="Tools" preserve="all" />
+    <type fullname="ToolsTabView" preserve="all" />
+    <type fullname="TopBarSectionView" preserve="all" />
+    <type fullname="TopBarTabView" preserve="all" />
+    <type fullname="TransformEditor" preserve="all" />
+    <type fullname="TutorialModelingObjectTabView" preserve="all" />
+    <type fullname="UI.View.BottomSystemTextView" preserve="all" />
+    <type fullname="UI.View.ButtonView.GrowConvertButtonView" preserve="all" />
+    <type fullname="UI.View.FunctionVideoTutorialItemView" preserve="all" />
+    <type fullname="UI.View.ModelingMenuView.CustomScroll.BaseCustomScrollView" preserve="all" />
+    <type fullname="UI.View.ModelingMenuView.CustomScroll.BevelRadiusCustomScrollView" preserve="all" />
+    <type fullname="UI.View.ModelingMenuView.CustomScroll.LightBrightnessCustomScrollView" preserve="all" />
+    <type fullname="UI.View.ModelingMenuView.CustomScroll.LightRangeCustomScrollView" preserve="all" />
+    <type fullname="UI.Windows.Presentation.FunctionVideoWindowPresenter" preserve="all" />
+    <type fullname="UI.Windows.Presentation.SetBgColorPopupPresenter" preserve="all" />
+    <type fullname="UIStateManager" preserve="all" />
+    <type fullname="UnitsMeasurementSettingsItemView" preserve="all" />
+    <type fullname="UnityEngine.UI.HVLayoutGroup" preserve="all" />
+    <type fullname="Usercom" preserve="all" />
+    <type fullname="Utils" preserve="all" />
+    <type fullname="UvButtonRenderer" preserve="all" />
+    <type fullname="ValueTabView" preserve="all" />
+    <type fullname="ValueTextAndResendDragTabView" preserve="all" />
+    <type fullname="VertexColorPickerView" preserve="all" />
+    <type fullname="VertexPaintBrushSizeView" preserve="all" />
+    <type fullname="VertexPaintModeTabView" preserve="all" />
+    <type fullname="VertexSelectionModeView" preserve="all" />
+    <type fullname="VideoPlayerController" preserve="all" />
+    <type fullname="VideoTutorialButtonView" preserve="all" />
+    <type fullname="WhatsNewWindow" preserve="all" />
+    <type fullname="App.UI.ModelingToolsViewData" preserve="nothing" serialized="true" />
+    <type fullname="ChangeSegmentData" preserve="nothing" serialized="true" />
+    <type fullname="ColorUnityEvent" preserve="nothing" serialized="true" />
+    <type fullname="FeatureTutorialData" preserve="nothing" serialized="true" />
+    <type fullname="MaterialMetaData" preserve="nothing" serialized="true" />
+    <type fullname="ModelingApp.LightData" preserve="nothing" serialized="true" />
+    <type fullname="ModelingApp.ModelCategoryMeta" preserve="nothing" serialized="true" />
+    <type fullname="ModelingApp.ModelMeta" preserve="nothing" serialized="true" />
+    <type fullname="ModelingApp.TextureCategoryMeta" preserve="nothing" serialized="true" />
+    <type fullname="ModelingApp.TextureMeta" preserve="nothing" serialized="true" />
+    <type fullname="ModelingApp.UI.Windows.Presentation.Tutorial.TutorialInteractivePopupPresenter/TutorialBottomMenuData" preserve="nothing" serialized="true" />
+    <type fullname="ModelingApp.Undo.Manipulators.ManipulatorScaler/ManipulatorScalingSettings" preserve="nothing" serialized="true" />
+    <type fullname="RateUsServiceWindowView/StarData" preserve="nothing" serialized="true" />
+    <type fullname="App.UI.SectionViewData" preserve="nothing" serialized="true" />
+    <type fullname="ModelingApp.DebugTools.DebugSlider/FloatUnityAction" preserve="nothing" serialized="true" />
+    <type fullname="ModelingApp.Tutorial.TutorialStep" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="I2Localization, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="I2.Loc.Localize" preserve="all" />
+    <type fullname="I2.Loc.EventCallback" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="MetaCore, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="AnchorSetting" preserve="all" />
+    <type fullname="LogsView" preserve="all" />
+    <type fullname="MetaCore.UI.AnchorSetter" preserve="all" />
+    <type fullname="MetaCore.UI.ButtonSettings" preserve="all" />
+    <type fullname="MetaCore.UI.FakeRotation" preserve="all" />
+    <type fullname="OpenURLButton" preserve="all" />
+    <type fullname="OrientationColor" preserve="all" />
+    <type fullname="OrientationEventSender" preserve="all" />
+    <type fullname="PlacerVertical" preserve="all" />
+    <type fullname="RotationSetter" preserve="all" />
+    <type fullname="VideoTutorialOrientationManager" preserve="all" />
+  </assembly>
+  <assembly fullname="SimpleFileBrowser.Runtime, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="LongClickDeselectHelper" preserve="all" />
+    <type fullname="SimpleFileBrowser.FileBrowser" preserve="all" />
+    <type fullname="SimpleFileBrowser.FileBrowserContextMenu" preserve="all" />
+    <type fullname="SimpleFileBrowser.FileBrowserCursorHandler" preserve="all" />
+    <type fullname="SimpleFileBrowser.FileBrowserDeleteConfirmationPanel" preserve="all" />
+    <type fullname="SimpleFileBrowser.FileBrowserItem" preserve="all" />
+    <type fullname="SimpleFileBrowser.FileBrowserMovement" preserve="all" />
+    <type fullname="SimpleFileBrowser.FileBrowserQuickLink" preserve="all" />
+    <type fullname="SimpleFileBrowser.NewFileBrowserRenamedItem" preserve="all" />
+    <type fullname="SimpleFileBrowser.NonDrawingGraphic" preserve="all" />
+    <type fullname="SimpleFileBrowser.PathFolderView" preserve="all" />
+    <type fullname="SimpleFileBrowser.PathView" preserve="all" />
+    <type fullname="SimpleFileBrowser.RecycledListView" preserve="all" />
+    <type fullname="SimpleFileBrowser.FileBrowser/FiletypeIcon" preserve="nothing" serialized="true" />
+    <type fullname="SimpleFileBrowser.FileBrowser/QuickLink" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="SuperScroll, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="SuperScrollView.LoopListView2" preserve="all" />
+    <type fullname="SuperScrollView.LoopListViewItem2" preserve="all" />
+    <type fullname="SuperScrollView.ItemPrefabConfData" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.Addressables, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.AddressableAssets.Addressables" preserve="all" />
+    <type fullname="UnityEngine.AddressableAssets.AssetReferenceGameObject" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="Unity.ResourceManager, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null" preserve="all">
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AssetBundleProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.AtlasSpriteProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.BundledAssetProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.InstanceProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.LegacyResourcesProvider" preserve="all" />
+    <type fullname="UnityEngine.ResourceManagement.ResourceProviders.SceneProvider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AnimationModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Animation" preserve="all" />
+    <type fullname="UnityEngine.AnimationClip" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.AudioModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.AudioListener" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.CoreModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Camera" preserve="all" />
+    <type fullname="UnityEngine.FlareLayer" preserve="all" />
+    <type fullname="UnityEngine.GameObject" preserve="all" />
+    <type fullname="UnityEngine.Light" preserve="all" />
+    <type fullname="UnityEngine.LightingSettings" preserve="all" />
+    <type fullname="UnityEngine.LightmapSettings" preserve="all" />
+    <type fullname="UnityEngine.LightProbes" preserve="all" />
+    <type fullname="UnityEngine.Material" preserve="all" />
+    <type fullname="UnityEngine.Mesh" preserve="all" />
+    <type fullname="UnityEngine.MeshFilter" preserve="all" />
+    <type fullname="UnityEngine.MeshRenderer" preserve="all" />
+    <type fullname="UnityEngine.Object" preserve="all" />
+    <type fullname="UnityEngine.RectTransform" preserve="all" />
+    <type fullname="UnityEngine.RenderSettings" preserve="all" />
+    <type fullname="UnityEngine.Shader" preserve="all" />
+    <type fullname="UnityEngine.Sprite" preserve="all" />
+    <type fullname="UnityEngine.SpriteRenderer" preserve="all" />
+    <type fullname="UnityEngine.TextAsset" preserve="all" />
+    <type fullname="UnityEngine.Texture2D" preserve="all" />
+    <type fullname="UnityEngine.Transform" preserve="all" />
+    <type fullname="UnityEngine.U2D.SpriteAtlas" preserve="all" />
+    <type fullname="UnityEngine.Events.ArgumentCache" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentCallGroup" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.PersistentListenerMode" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`1[System.Boolean]" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`1[System.Int32]" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`1[System.String]" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`1[UnityEngine.EventSystems.PointerEventData]" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`1[UnityEngine.UI.Slider]" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.Events.UnityEvent`1[UnityEngine.UI.Text]" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.RectOffset" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.PhysicsModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.BoxCollider" preserve="all" />
+    <type fullname="UnityEngine.CapsuleCollider" preserve="all" />
+    <type fullname="UnityEngine.MeshCollider" preserve="all" />
+    <type fullname="UnityEngine.SphereCollider" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.TextRenderingModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Font" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.UI, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.EventSystems.EventSystem" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.EventTrigger" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.StandaloneInputModule" preserve="all" />
+    <type fullname="UnityEngine.UI.AspectRatioFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.Button" preserve="all" />
+    <type fullname="UnityEngine.UI.CanvasScaler" preserve="all" />
+    <type fullname="UnityEngine.UI.ContentSizeFitter" preserve="all" />
+    <type fullname="UnityEngine.UI.Dropdown" preserve="all" />
+    <type fullname="UnityEngine.UI.GraphicRaycaster" preserve="all" />
+    <type fullname="UnityEngine.UI.GridLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.HorizontalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.UI.Image" preserve="all" />
+    <type fullname="UnityEngine.UI.InputField" preserve="all" />
+    <type fullname="UnityEngine.UI.LayoutElement" preserve="all" />
+    <type fullname="UnityEngine.UI.Mask" preserve="all" />
+    <type fullname="UnityEngine.UI.Outline" preserve="all" />
+    <type fullname="UnityEngine.UI.RawImage" preserve="all" />
+    <type fullname="UnityEngine.UI.RectMask2D" preserve="all" />
+    <type fullname="UnityEngine.UI.Scrollbar" preserve="all" />
+    <type fullname="UnityEngine.UI.ScrollRect" preserve="all" />
+    <type fullname="UnityEngine.UI.Shadow" preserve="all" />
+    <type fullname="UnityEngine.UI.Slider" preserve="all" />
+    <type fullname="UnityEngine.UI.Text" preserve="all" />
+    <type fullname="UnityEngine.UI.Toggle" preserve="all" />
+    <type fullname="UnityEngine.UI.VerticalLayoutGroup" preserve="all" />
+    <type fullname="UnityEngine.EventSystems.EventTrigger/Entry" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.EventSystems.EventTrigger/TriggerEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.AnimationTriggers" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Button/ButtonClickedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ColorBlock" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Dropdown/DropdownEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Dropdown/OptionData" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Dropdown/OptionDataList" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.FontData" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/EndEditEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/OnChangeEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.InputField/SubmitEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.MaskableGraphic/CullStateChangedEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Navigation" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.ScrollRect/ScrollRectEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Scrollbar/ScrollEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Slider/SliderEvent" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.SpriteState" preserve="nothing" serialized="true" />
+    <type fullname="UnityEngine.UI.Toggle/ToggleEvent" preserve="nothing" serialized="true" />
+  </assembly>
+  <assembly fullname="UnityEngine.UIModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Canvas" preserve="all" />
+    <type fullname="UnityEngine.CanvasRenderer" preserve="all" />
+  </assembly>
+  <assembly fullname="UnityEngine.VideoModule, Version=0.0.0.0, Culture=neutral, PublicKeyToken=null">
+    <type fullname="UnityEngine.Video.VideoPlayer" preserve="all" />
+  </assembly>
+</linker>

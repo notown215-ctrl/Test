@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "24396131901",
+    "firebase_url": "https://d-modeling-app.firebaseio.com",
+    "project_id": "d-modeling-app",
+    "storage_bucket": "d-modeling-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:24396131901:android:581218005a893581c9c454",
+        "android_client_info": {
+          "package_name": "com.inforcegames.app3dmodelling"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "24396131901-f6d6od2sgtt2ud0q8cmqm85nuot7je9h.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAwq3pA7szE1fU2OGfyTuYwUgyHG0YxkVA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "24396131901-41uhg71dtv4v02qqftfh3438lsp01hpn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "24396131901-4ldseaeon23ff9aph075598fljfkfhne.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "info.3dmodelingapp.3dmodeling",
+                "app_store_id": "1583923782"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
